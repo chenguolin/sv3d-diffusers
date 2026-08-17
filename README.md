@@ -1,3 +1,5 @@
+
+
 # SV3D-diffusers
 
 ![](assets/sv3doutputs.gif)
@@ -29,7 +31,7 @@ pip3 install -r requirements.txt
 # export HF_ENDPOINT=https://hf-mirror.com
 python3 infer.py --output_dir out/ --image_path assets/images/sculpture.png --elevation 10 --half_precision --seed -1
 ```
-The synthesized video will save at `out/` as a `.gif` file.
+The synthesized video will save at `out/` as a `.gif` file named after the input image.
 
 
 ## 📸 Results
